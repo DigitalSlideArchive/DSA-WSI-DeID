@@ -134,7 +134,7 @@ RUN . ~/.bashrc && \
     cd /root/.nvm/versions/node/v14.21.3/lib/node_modules/npm/node_modules/query-string && \
     npm install 'decode-uri-component@^0.5.1' && \
     # We can't actually upgrade tar past 6.x \
-    sed -i 's/4\.4\.19/8.0.0/g' /root/.nvm/versions/node/v14.21.3/lib/node_modules/npm/node_modules/tar/package.json && \
+    sed -i 's/4\.4\.19/8.1.0/g' /root/.nvm/versions/node/v14.21.3/lib/node_modules/npm/node_modules/tar/package.json && \
     npm --version && \
     find / -xdev -name ip -exec grep '"version"' {}/package.json \; && \
     rm -rf /root/.nvm/.cache && \
